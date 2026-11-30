@@ -1,6 +1,6 @@
 ---
 collections:
   - name: telekom_mms.icinga_director
-    version: 2.6.1
+    version: 2.7.0
   - name: community.general
     version: 14.0.1
