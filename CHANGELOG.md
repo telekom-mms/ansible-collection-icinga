@@ -1,11 +1,13 @@
 # Changelog
 
-## [3.0.2](https://github.com/telekom-mms/ansible-collection-icinga/tree/3.0.2) (2026-11-11)
+## [3.0.2](https://github.com/telekom-mms/ansible-collection-icinga/tree/3.0.2) (2026-12-16)
 
 [Full Changelog](https://github.com/telekom-mms/ansible-collection-icinga/compare/3.0.1...3.0.2)
 
 **Merged pull requests:**
 
+- Update dependency community.general to v14.1.0 [\#168](https://github.com/telekom-mms/ansible-collection-icinga/pull/168) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency telekom\_mms.icinga\_director to v2.7.0 [\#167](https://github.com/telekom-mms/ansible-collection-icinga/pull/167) ([renovate[bot]](https://github.com/apps/renovate))
 - Update dependency community.general to v14.0.1 [\#164](https://github.com/telekom-mms/ansible-collection-icinga/pull/164) ([renovate[bot]](https://github.com/apps/renovate))
 - Update dependency community.general to v14 [\#163](https://github.com/telekom-mms/ansible-collection-icinga/pull/163) ([renovate[bot]](https://github.com/apps/renovate))
 - Update actions/setup-python digest to 6d4fd22 [\#162](https://github.com/telekom-mms/ansible-collection-icinga/pull/162) ([renovate[bot]](https://github.com/apps/renovate))
