@@ -107,7 +107,7 @@ jobs:
 
   call-linting:
     name: Ansible Lint
-    uses: telekom-mms/.github/.github/workflows/ansible-lint.yml@9505ee0cc15f59a93d52e6b04eefa2c600a21fc0 # main
+    uses: telekom-mms/.github/.github/workflows/ansible-lint.yml@35e7e6d760ed5cf3e17e26402e61bad06a3960af # main
 
   molecule:
     name: Molecule
